@@ -9,7 +9,7 @@
 
 ## In review
 
-- [ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp/pull/35854) (140.6k stars): docs : fix preset examples after mmap removal
+- [ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp/pull/35854) (140.7k stars): docs : fix preset examples after mmap removal
 - [scikit-learn/scikit-learn](https://github.com/scikit-learn/scikit-learn/pull/35843) (68.7k stars): FIX Avoid negative OAS shrinkage on near-isotropic covariances
 - [run-llama/llama_index](https://github.com/run-llama/llama_index/pull/25100) (53.4k stars): fix(workflow): deny handoffs by default when can_handoff_to is None
 - [sgl-project/sglang](https://github.com/sgl-project/sglang/pull/60749) (40.2k stars): [Fix] sgl-kernel/cpu: reject out-of-range positions in apply_rotary_emb_cpu
