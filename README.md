@@ -2,7 +2,7 @@
 
 Third year Software Engineering student at Ontario Tech. I like backend work and building things people actually use.
 
-From April to July 2026 I interned at Idrak on the Python, FastAPI and PostgreSQL backend for software that connects AR glasses to a Shopify fulfillment platform. That code is private so what's here is school, personal and open source work.
+From April to July 2026 I interned at Idrak on the Python, FastAPI and PostgreSQL backend of a Shopify fulfillment platform. That code is private so what's here is school, personal and open source work.
 
 ## Projects
 
