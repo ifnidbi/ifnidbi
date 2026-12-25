@@ -50,10 +50,30 @@ def fmt_stars(n):
     return f"{n/1000:.1f}k".replace(".0k", "k") if n >= 1000 else str(n)
 
 
+def card(prs):
+    merged = [p for p in prs if p["state"] == "merged"]
+    review = [p for p in prs if p["state"] == "open"]
+    projects = {p["repo"] for p in merged + review}
+    nums = [(len(merged), "merged"), (len(review), "in review"), (len(projects), "projects")]
+    w, h = 420, 96
+    f = "-apple-system,Segoe UI,Helvetica,Arial,sans-serif"
+    s = [f'<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}">',
+         f'<rect x="0.5" y="0.5" width="{w-1}" height="{h-1}" rx="12" fill="#0d1117" stroke="#30363d"/>']
+    for i, (n, label) in enumerate(nums):
+        x = 28 + i * 135
+        color = "#a371f7" if i == 0 else "#e6edf3"
+        s.append(f'<text x="{x}" y="52" style="font:700 32px {f}" fill="{color}">{n}</text>')
+        s.append(f'<text x="{x}" y="76" style="font:13px {f}" fill="#8b949e">{label}</text>')
+    s.append("</svg>")
+    return "\n".join(s) + "\n"
+
+
 def summary(prs):
-    merged = sum(p["state"] == "merged" for p in prs)
-    review = sum(p["state"] == "open" for p in prs)
-    return f"<p align=\"center\"><sub>also fixing bugs in open source on the side: {merged} merged, {review} in review · <a href=\"OSS.md\">list</a></sub></p>"
+    merged = sorted((p for p in prs if p["state"] == "merged"), key=lambda p: -p["stars"])
+    lines = ['<img src="oss-card.svg" width="420" alt="open source pull requests"/>', "", "Merged fixes in:", ""]
+    lines += [f"- [{p['repo']}]({p['url']}): {p['title']}" for p in merged]
+    lines += ["", "<sub>[see everything in review](OSS.md) · updated daily by a GitHub Action</sub>"]
+    return "\n".join(lines)
 
 
 def full_list(prs):
@@ -71,6 +91,8 @@ def full_list(prs):
 def main():
     prs = fetch()
     root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+    with open(os.path.join(root, "oss-card.svg"), "w") as f:
+        f.write(card(prs))
     with open(os.path.join(root, "OSS.md"), "w") as f:
         f.write(full_list(prs))
     path = os.path.join(root, "README.md")
