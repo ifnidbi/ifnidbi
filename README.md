@@ -1,51 +1,71 @@
-# Hi, I'm Ates
+<div align="center">
 
-Third year Software Engineering student at Ontario Tech. I like backend work and building things people actually use.
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=190&section=header&text=hey,%20i'm%20ates&fontSize=48&fontColor=ffffff&fontAlignY=36&desc=swe%20student%20%40%20ontario%20tech%20%C2%B7%20ex-swe%20intern%20%40%20idrak&descSize=18&descAlignY=58" width="100%" alt="hey, i'm ates"/>
 
-From April to July 2026 I interned at Idrak on the Python, FastAPI and PostgreSQL backend of a Shopify fulfillment platform. That code is private so what's here is school, personal and open source work.
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&pause=1200&color=58A6FF&center=true&vCenter=true&width=620&lines=i+build+backends+people+actually+use;interned+at+a+startup+in+summer+2026;my+side+project+has+made+%241%2C000%2B;looking+for+summer+2027+internships" alt="typing intro"/>
 
-## Projects
+<a href="https://www.linkedin.com/in/atestural"><img src="https://img.shields.io/badge/LinkedIn-atestural-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="mailto:atesturalca@gmail.com"><img src="https://img.shields.io/badge/Email-say%20hi-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+<img src="https://img.shields.io/badge/Toronto-anywhere%20in%20Canada-2ea043?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Toronto, open to anywhere in Canada"/>
 
-- [Extra-Credit](https://github.com/ifnidbi/Extra-Credit): marketplace where Ontario Tech students sell used stuff. Flask, MySQL, 18 tests, CI. Final project grade 97%.
-- [Route planner](https://github.com/ifnidbi/intelligent-route-planner): compares UCS, Greedy and A* on a campus map. Built with a team in Python.
-- Counter-Strike Trade Up Maximizer: finds trade ups worth more than they cost. $1,000+ profit so far. Website coming soon.
+</div>
 
-## Open source
+## 👋 about me
+
+- 💼 **ex-swe intern @ Idrak**, a startup. Apr to Jul 2026 on the Python, FastAPI and PostgreSQL backend of a Shopify fulfillment platform. Favourite fix: one bad order used to undo the whole batch. Now it fails on its own and the rest go through.
+- 🎓 **3rd year Software Engineering @ Ontario Tech**
+- 🤖 **captained my high school robotics team.** Grew it from 7 people to 45+ and raised $40,000+ in sponsors
+- 🏊 **lifeguard and swim instructor** for the City of Toronto. 1,000+ students taught
+- 🔎 **looking for** summer 2027 internships and co-ops
+
+## 🛠️ projects
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<img src="assets/tradeup.svg" width="100%" alt="Counter-Strike Trade Up Maximizer"/>
+<br/>Finds Counter-Strike trade ups worth more than they cost. Made me $1,000+ so far.
+<br/><br/><img src="https://skillicons.dev/icons?i=python,fastapi,postgres&perline=6" height="32" alt="Python, FastAPI, PostgreSQL"/>
+<br/><sub>🔒 private for now · website coming soon</sub>
+</td>
+<td width="50%" valign="top">
+<img src="assets/posture.svg" width="100%" alt="Posture Correction Device"/>
+<br/>A wearable that learns how you sit and catches you slouching. In testing good posture lasted 10x longer.
+<br/><br/><img src="https://skillicons.dev/icons?i=arduino,cpp&perline=6" height="32" alt="Arduino, C++"/>
+<br/><sub>🥉 Toronto Science Fair bronze medal</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<img src="assets/lockbox.svg" width="100%" alt="Pomodoro Phone Lockbox"/>
+<br/>Your phone goes in, you pick your study cycles and the lid stays locked until you're done. 3D printed.
+<br/><br/><img src="https://skillicons.dev/icons?i=arduino,cpp&perline=6" height="32" alt="Arduino, C++"/>
+<br/><sub>💯 only student with 100% both semesters</sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/ifnidbi/Extra-Credit"><img src="https://raw.githubusercontent.com/ifnidbi/Extra-Credit/main/docs/evidence/catalog-filter.png" width="100%" alt="Extra-Credit catalog page"/></a>
+<br/><b><a href="https://github.com/ifnidbi/Extra-Credit">Extra-Credit</a></b>: a marketplace where Ontario Tech students sell their used stuff. I built almost all of it.
+<br/><br/><img src="https://skillicons.dev/icons?i=python,flask,mysql,docker,githubactions&perline=6" height="32" alt="Python, Flask, MySQL, Docker, GitHub Actions"/>
+<br/><sub>📈 97% final grade</sub>
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top">
+<a href="https://github.com/ifnidbi/intelligent-route-planner"><img src="https://raw.githubusercontent.com/ifnidbi/intelligent-route-planner/main/docs/route-comparison.svg" width="100%" alt="UCS, Greedy and A* on the same campus map"/></a>
+<br/><b><a href="https://github.com/ifnidbi/intelligent-route-planner">Route planner</a></b>: three search algorithms race across the same campus map. A* finds the cheapest route and checks fewer cells than UCS. Greedy is fastest but takes a worse route.
+<br/><br/><img src="https://skillicons.dev/icons?i=python&perline=6" height="32" alt="Python"/>
+</td>
+</tr>
+</table>
+
+## ⚡ what i use
+
+<p align="center">
+<img src="https://skillicons.dev/icons?i=python,fastapi,postgres,docker,git,java,cpp,js,ts,vue,nuxtjs,nodejs,express,mongodb,mysql,flask,arduino&perline=9" alt="tech I use"/>
+</p>
 
 <!-- OSS:START -->
-![Open source pull requests](oss-card.svg)
-
-**Merged**
-
-- [psycopg/psycopg](https://github.com/psycopg/psycopg/pull/1588) (2.6k stars): perf(c): dump big ints without a temporary bytes object
-- [psd-tools/psd-tools](https://github.com/psd-tools/psd-tools/pull/1353) (1.5k stars): fix(composite): keep the Background under a shallow knockout at the document root
-- [narumiruna/pi-extensions](https://github.com/narumiruna/pi-extensions/pull/2368) (844 stars): fix(pi-accounts): preserve provider model fields on runtime overlay
-- [Sekai-World/sekai-viewer](https://github.com/Sekai-World/sekai-viewer/pull/771) (536 stars): fix(live2d): keep parameter overrides after model updates
-
-**In review**
-
-- [ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp/pull/35854) (140.6k stars): docs : fix preset examples after mmap removal
-- [scikit-learn/scikit-learn](https://github.com/scikit-learn/scikit-learn/pull/35843) (68.7k stars): FIX Avoid negative OAS shrinkage on near-isotropic covariances
-- [run-llama/llama_index](https://github.com/run-llama/llama_index/pull/25100) (53.4k stars): fix(workflow): deny handoffs by default when can_handoff_to is None
-- [sgl-project/sglang](https://github.com/sgl-project/sglang/pull/60749) (40.2k stars): [Fix] sgl-kernel/cpu: reject out-of-range positions in apply_rotary_emb_cpu
-- [huggingface/diffusers](https://github.com/huggingface/diffusers/pull/15723) (35.2k stars): [community] Fix batched denoising in ComposableStableDiffusionPipeline
-- [vercel/ai](https://github.com/vercel/ai/pull/26687) (28.7k stars): feat(ai): pass providerOptions to maxImagesPerCall function
-- [modelcontextprotocol/typescript-sdk](https://github.com/modelcontextprotocol/typescript-sdk/pull/3421) (14k stars): docs(clients): document StreamableHTTPClientTransport requestInit for custom headers
-- [dask/dask](https://github.com/dask/dask/pull/12920) (14k stars): Use cross-process lock for SerializableLock in da.store
-- [kanbn/kan](https://github.com/kanbn/kan/pull/890) (6.2k stars): fix(web): allow thumbnails from S3 on private IPs
-- [RDFLib/rdflib](https://github.com/RDFLib/rdflib/pull/3919) (2.6k stars): fix(term): decode xsd:hexBinary with a leading '#'
-
-_Updated daily by a GitHub Action in this repo._
+<p align="center"><sub>also fixing bugs in open source on the side: 4 merged, 10 in review · <a href="OSS.md">list</a></sub></p>
 <!-- OSS:END -->
 
-## What I use
-
-**Most:** Python, FastAPI, PostgreSQL, SQL, Git
-
-**Also:** Java, C++, JavaScript, Vue, Node.js, MySQL, Docker, pytest, Arduino
-
-## Contact
-
-Looking for software internships and co-ops starting May 2027.
-
-[LinkedIn](https://www.linkedin.com/in/atestural) · atesturalca@gmail.com
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=100&section=footer" width="100%" alt=""/>
