@@ -4,13 +4,13 @@
 
 - [psycopg/psycopg](https://github.com/psycopg/psycopg/pull/1588) (2.6k stars): perf(c): dump big ints without a temporary bytes object
 - [psd-tools/psd-tools](https://github.com/psd-tools/psd-tools/pull/1353) (1.5k stars): fix(composite): keep the Background under a shallow knockout at the document root
-- [narumiruna/pi-extensions](https://github.com/narumiruna/pi-extensions/pull/2368) (845 stars): fix(pi-accounts): preserve provider model fields on runtime overlay
+- [narumiruna/pi-extensions](https://github.com/narumiruna/pi-extensions/pull/2368) (846 stars): fix(pi-accounts): preserve provider model fields on runtime overlay
 - [Sekai-World/sekai-viewer](https://github.com/Sekai-World/sekai-viewer/pull/771) (537 stars): fix(live2d): keep parameter overrides after model updates
 
 ## In review
 
-- [ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp/pull/35854) (140.8k stars): docs : fix preset examples after mmap removal
-- [scikit-learn/scikit-learn](https://github.com/scikit-learn/scikit-learn/pull/35843) (68.7k stars): FIX Avoid negative OAS shrinkage on near-isotropic covariances
+- [ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp/pull/35854) (141k stars): docs : fix preset examples after mmap removal
+- [scikit-learn/scikit-learn](https://github.com/scikit-learn/scikit-learn/pull/35843) (68.8k stars): FIX Avoid negative OAS shrinkage on near-isotropic covariances
 - [run-llama/llama_index](https://github.com/run-llama/llama_index/pull/25100) (53.4k stars): fix(workflow): deny handoffs by default when can_handoff_to is None
 - [sgl-project/sglang](https://github.com/sgl-project/sglang/pull/60749) (40.2k stars): [Fix] sgl-kernel/cpu: reject out-of-range positions in apply_rotary_emb_cpu
 - [huggingface/diffusers](https://github.com/huggingface/diffusers/pull/15723) (35.2k stars): [community] Fix batched denoising in ComposableStableDiffusionPipeline
