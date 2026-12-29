@@ -11,7 +11,7 @@ import re
 import urllib.request
 
 USER = "ifnidbi"
-SKIP_OWNERS = {USER.lower(), "idrak-entreprises"}
+SKIP_OWNERS = {USER.lower(), "idrak-entreprises", "sekai-world"}
 TOKEN = os.environ.get("GITHUB_TOKEN", "")
 
 
@@ -54,7 +54,7 @@ def fmt_stars(n):
 def card(prs):
     sans = "-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif"
     mono = "ui-monospace,SFMono-Regular,Menlo,Consolas,monospace"
-    bg, line, text, muted, accent = "#0d1117", "#262c36", "#e6edf3", "#8b949e", "#ffb454"
+    bg, line, text, muted, accent = "#0d1117", "#2a313c", "#e6edf3", "#8b949e", "#ffb454"
     merged = sorted((p for p in prs if p["state"] == "merged"), key=lambda p: -p["stars"])
     review = [p for p in prs if p["state"] == "open"]
     projects = {p["repo"] for p in merged + review}
@@ -66,7 +66,8 @@ def card(prs):
                 f'style="font:{weight} {size}px {font};letter-spacing:{spacing}px">{html.escape(str(s))}</text>')
 
     out = [f'<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}">',
-           f'<rect x="0.5" y="0.5" width="{w-1}" height="{h-1}" rx="10" fill="{bg}" stroke="{line}"/>',
+           f'<rect x="0.5" y="0.5" width="{w-1}" height="{h-1}" rx="12" fill="{bg}" stroke="{line}"/>',
+           f'<rect x="0" y="0" width="{w}" height="4" rx="2" fill="{accent}"/>',
            t(36, 42, "OPEN SOURCE", 12, muted, 500, mono, spacing=1.5),
            t(w - 36, 42, "fixes i've sent to other people's projects", 12, muted, 500, mono, "end")]
     for i, (n, label) in enumerate([(len(merged), "merged"), (len(review), "in review"), (len(projects), "projects")]):

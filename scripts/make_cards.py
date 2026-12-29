@@ -1,11 +1,11 @@
 #!/usr/bin/env python3
-"""Draws the header and project cards in assets/. Run by hand after editing the text below."""
+"""Draws the stats strip, project grid and link buttons in assets/. Run by hand after editing the text below."""
 import html, os
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SANS = "-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif"
 MONO = "ui-monospace,SFMono-Regular,Menlo,Consolas,monospace"
-BG, LINE, TEXT, MUTED, ACCENT = "#0d1117", "#262c36", "#e6edf3", "#8b949e", "#ffb454"
+BG, TILE, LINE, TEXT, MUTED, ACCENT = "#0d1117", "#161b22", "#2a313c", "#e6edf3", "#8b949e", "#ffb454"
 W = 880
 
 
@@ -14,63 +14,73 @@ def t(x, y, s, size, color=TEXT, weight=400, font=SANS, anchor="start", spacing=
             f'style="font:{weight} {size}px {font};letter-spacing:{spacing}px">{html.escape(s)}</text>')
 
 
-def frame(h, body):
-    return "\n".join([f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{h}" viewBox="0 0 {W} {h}">',
-                      f'<rect x="0.5" y="0.5" width="{W-1}" height="{h-1}" rx="10" fill="{BG}" stroke="{LINE}"/>',
+def svg(w, h, body):
+    return "\n".join([f'<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}">',
                       *body, "</svg>"]) + "\n"
 
 
-def dots(x0, y0, cols, rows, gap):
-    out = []
-    for r in range(rows):
-        for c in range(cols):
-            op = 0.10 + 0.5 * (c / cols) * (1 - r / rows)
-            out.append(f'<circle cx="{x0 + c*gap}" cy="{y0 + r*gap}" r="1.6" fill="{ACCENT}" opacity="{op:.2f}"/>')
-    return out
-
-
-def header():
-    h = 290
-    b = dots(640, 40, 12, 6, 16)
-    b += [t(36, 48, "TORONTO, CANADA", 12, MUTED, 500, MONO, spacing=1.5),
-          t(36, 112, "ates tural", 58, TEXT, 800),
-          t(36, 148, "swe student at ontario tech. interned at idrak on the python, fastapi and", 16, MUTED),
-          t(36, 172, "postgresql backend of a shopify fulfillment platform.", 16, MUTED),
-          f'<line x1="36" y1="200" x2="{W-36}" y2="200" stroke="{LINE}"/>']
-    stats = [("apr-jul '26", "swe intern @ idrak"), ("$1,000+", "from my side project"),
-             ("1,000+", "swimmers taught"), ("bronze", "toronto science fair")]
-    col = (W - 72) / 4
-    for i, (big, small) in enumerate(stats):
-        x = 36 + i * col
-        b += [t(x, 240, big, 24, ACCENT, 700), t(x, 264, small, 12, MUTED, 500, MONO)]
-    return frame(h, b)
+def stats():
+    h = 112
+    items = [("Apr-Jul '26", "swe intern @ idrak"), ("$1,000+", "from my side project"),
+             ("1,000+", "swimmers taught"), ("Bronze", "toronto science fair")]
+    b = [f'<rect x="0.5" y="0.5" width="{W-1}" height="{h-1}" rx="12" fill="{BG}" stroke="{LINE}"/>',
+         f'<rect x="0" y="0" width="{W}" height="4" rx="2" fill="{ACCENT}"/>']
+    col = W / 4
+    for i, (big, small) in enumerate(items):
+        cx = col * i + col / 2
+        if i:
+            b.append(f'<line x1="{col*i}" y1="30" x2="{col*i}" y2="86" stroke="{LINE}"/>')
+        b += [t(cx, 62, big, 28, ACCENT, 800, anchor="middle"), t(cx, 86, small, 12, MUTED, 500, MONO, "middle")]
+    return svg(W, h, b)
 
 
 PROJECTS = [
-    ("cs trade up maximizer", "finds counter-strike trade ups worth more than they cost", "python · fastapi · postgresql", "$1,000+", "profit so far"),
-    ("posture correction device", "a wearable that catches you slouching. built with a partner", "arduino · c++", "bronze", "toronto science fair"),
-    ("pomodoro phone lockbox", "locks your phone away until your study cycles are done", "arduino · c++ · 3d printed", "100%", "stem showcase"),
-    ("extra-credit", "marketplace for ontario tech students. i built almost all of it", "python · flask · mysql · docker", "97%", "final grade"),
+    ("CS Trade Up Maximizer", "Finds Counter-Strike trade ups", "worth more than they cost", "python · fastapi · postgresql", "$1,000+", "profit so far"),
+    ("Posture Correction Device", "A wearable that catches you", "slouching. Built with a partner", "arduino · c++", "Bronze", "toronto science fair"),
+    ("Pomodoro Phone Lockbox", "Locks your phone away until", "your study cycles are done", "arduino · c++ · 3d printed", "100%", "stem showcase"),
+    ("Extra-Credit", "Marketplace for Ontario Tech", "students. I built almost all of it", "python · flask · mysql · docker", "97%", "final grade"),
 ]
 
 
 def projects():
-    row, top = 92, 64
-    h = top + row * len(PROJECTS) + 16
-    b = [t(36, 42, "PROJECTS", 12, MUTED, 500, MONO, spacing=1.5)]
-    for i, (name, line, tags, big, small) in enumerate(PROJECTS):
-        y = top + i * row
-        b.append(f'<line x1="36" y1="{y}" x2="{W-36}" y2="{y}" stroke="{LINE}"/>')
-        b += [t(36, y + 36, f"0{i+1}", 13, ACCENT, 600, MONO),
-              t(80, y + 36, name, 19, TEXT, 700),
-              t(80, y + 60, line, 14, MUTED),
-              t(80, y + 80, tags, 11, MUTED, 500, MONO),
-              t(W - 36, y + 42, big, 26, ACCENT, 700, anchor="end"),
-              t(W - 36, y + 64, small, 11, MUTED, 500, MONO, anchor="end")]
-    return frame(h, b)
+    gap, th = 16, 176
+    tw = (W - gap) / 2
+    h = th * 2 + gap
+    b = []
+    for i, (name, l1, l2, tags, big, small) in enumerate(PROJECTS):
+        x, y = (i % 2) * (tw + gap), (i // 2) * (th + gap)
+        b += [f'<rect x="{x+0.5}" y="{y+0.5}" width="{tw-1}" height="{th-1}" rx="12" fill="{TILE}" stroke="{LINE}"/>',
+              t(x + 24, y + 36, f"0{i+1}", 12, ACCENT, 600, MONO, spacing=1),
+              t(x + tw - 24, y + 40, big, 26, ACCENT, 800, anchor="end"),
+              t(x + tw - 24, y + 58, small, 11, MUTED, 500, MONO, "end"),
+              t(x + 24, y + 86, name, 19, TEXT, 700),
+              t(x + 24, y + 110, l1, 14, MUTED),
+              t(x + 24, y + 129, l2, 14, MUTED),
+              f'<line x1="{x+24}" y1="{y+146}" x2="{x+tw-24}" y2="{y+146}" stroke="{LINE}"/>',
+              t(x + 24, y + 164, tags, 11, MUTED, 500, MONO)]
+    return svg(W, h, b)
+
+
+ICONS = {
+    "linkedin": '<rect x="16" y="10" width="18" height="18" rx="4" fill="{a}"/><text x="25" y="24" text-anchor="middle" fill="#0d1117" style="font:800 11px {f}">in</text>',
+    "email": '<rect x="15" y="12" width="20" height="14" rx="2.5" fill="none" stroke="{a}" stroke-width="2"/><path d="M16 13.5 L25 20 L34 13.5" fill="none" stroke="{a}" stroke-width="2"/>',
+    "location": '<path d="M25 9 C20 9 17 12.5 17 16.5 C17 22 25 29 25 29 C25 29 33 22 33 16.5 C33 12.5 30 9 25 9 Z" fill="{a}"/><circle cx="25" cy="16.5" r="3" fill="#0d1117"/>',
+}
+
+
+def button(icon, label):
+    w = 48 + len(label) * 8.4 + 18
+    b = [f'<rect x="0.5" y="0.5" width="{w-1}" height="37" rx="19" fill="{TILE}" stroke="{LINE}"/>',
+         ICONS[icon].format(a=ACCENT, f=SANS),
+         t(44, 24, label, 14, TEXT, 600)]
+    return svg(int(w), 38, b)
 
 
 if __name__ == "__main__":
-    for name, svg in [("header", header()), ("projects", projects())]:
+    out = {"stats": stats(), "projects": projects(),
+           "btn-linkedin": button("linkedin", "LinkedIn"),
+           "btn-email": button("email", "Email me"),
+           "btn-location": button("location", "Toronto, open to all of Canada")}
+    for name, s in out.items():
         with open(os.path.join(ROOT, "assets", f"{name}.svg"), "w") as f:
-            f.write(svg)
+            f.write(s)

@@ -1,14 +1,22 @@
-<img src="assets/header.svg" width="100%" alt="ates tural. swe student at ontario tech, ex-swe intern at idrak"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:ff8a3d,100:ffc46b&height=150&section=header&text=Ates%20Tural&fontSize=44&fontColor=0d1117&fontAlignY=34&desc=SWE%20student%20%40%20Ontario%20Tech%20%C2%B7%20ex-SWE%20intern%20%40%20Idrak&descSize=16&descAlignY=56&reversal=true" width="100%" alt="Ates Tural. SWE student at Ontario Tech, ex-SWE intern at Idrak"/>
 
-<p align="right"><sub><a href="https://www.linkedin.com/in/atestural">linkedin</a> · <a href="mailto:atesturalca@gmail.com">email</a> · looking for summer 2027 internships, anywhere in canada</sub></p>
+<p align="center"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&pause=1200&color=FFB454&center=true&vCenter=true&width=560&height=30&lines=I+build+backends+people+actually+use;interned+at+a+startup+in+summer+2026;my+side+project+has+made+%241%2C000%2B;looking+for+summer+2027+internships" alt="I build backends people actually use"/></p>
 
-i like building backends that real people use. at idrak my favourite fix was a batch job where one bad order used to undo every order in it. now it fails on its own and the rest go through.
+<p align="center">
+<a href="https://www.linkedin.com/in/atestural"><img src="assets/btn-linkedin.svg" height="38" alt="LinkedIn"/></a>
+<a href="mailto:atesturalca@gmail.com"><img src="assets/btn-email.svg" height="38" alt="Email me"/></a>
+<img src="assets/btn-location.svg" height="38" alt="Toronto, open to all of Canada"/>
+</p>
 
-outside of code i lifeguard and teach swimming for the city of toronto, and i've made $1,000+ from a counter-strike trade up tool i built. website coming soon.
+I like building backends that real people use. At Idrak my favourite fix was a batch job where one bad order used to undo every order in it. Now it fails on its own and the rest go through.
 
-<img src="assets/projects.svg" width="100%" alt="projects: cs trade up maximizer, posture correction device, pomodoro phone lockbox, extra-credit"/>
+Outside of code I lifeguard and teach swimming for the City of Toronto, and I've made $1,000+ from a Counter-Strike trade up tool I built. Website coming soon.
 
-<p align="right"><sub>extra-credit is public: <a href="https://github.com/ifnidbi/Extra-Credit">see the repo →</a> the others are hardware or private for now</sub></p>
+<img src="assets/stats.svg" width="100%" alt="Apr-Jul 2026 SWE intern at Idrak, $1,000+ from my side project, 1,000+ swimmers taught, Bronze at the Toronto Science Fair"/>
+
+<img src="assets/projects.svg" width="100%" alt="Projects: CS Trade Up Maximizer, Posture Correction Device, Pomodoro Phone Lockbox, Extra-Credit"/>
+
+<p align="right"><sub>Extra-Credit is public: <a href="https://github.com/ifnidbi/Extra-Credit">see the repo →</a> The others are hardware or private for now.</sub></p>
 
 <!-- OSS:START -->
 <img src="oss-card.svg" width="100%" alt="open source pull requests"/>
