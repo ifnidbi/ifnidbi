@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="120" viewBox="0 0 840 120">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0f2027"/><stop offset="0.5" stop-color="#203a43"/><stop offset="1" stop-color="#2c5364"/></linearGradient></defs>
+<rect width="840" height="120" rx="14" fill="url(#g)"/>
+<text x="105.0" y="62" text-anchor="middle" style="font:800 30px -apple-system,Segoe UI,Helvetica,Arial,sans-serif" fill="#58a6ff">Apr-Jul '26</text>
+<text x="105.0" y="88" text-anchor="middle" style="font:500 13px -apple-system,Segoe UI,Helvetica,Arial,sans-serif" fill="#9fb3bf">swe intern @ idrak</text>
+<rect x="209.5" y="28" width="1" height="64" fill="#ffffff" opacity="0.12"/>
+<text x="315.0" y="62" text-anchor="middle" style="font:800 30px -apple-system,Segoe UI,Helvetica,Arial,sans-serif" fill="#58a6ff">$1,000+</text>
+<text x="315.0" y="88" text-anchor="middle" style="font:500 13px -apple-system,Segoe UI,Helvetica,Arial,sans-serif" fill="#9fb3bf">made by my side project</text>
+<rect x="419.5" y="28" width="1" height="64" fill="#ffffff" opacity="0.12"/>
+<text x="525.0" y="62" text-anchor="middle" style="font:800 30px -apple-system,Segoe UI,Helvetica,Arial,sans-serif" fill="#58a6ff">1,000+</text>
+<text x="525.0" y="88" text-anchor="middle" style="font:500 13px -apple-system,Segoe UI,Helvetica,Arial,sans-serif" fill="#9fb3bf">swimmers taught</text>
+<rect x="629.5" y="28" width="1" height="64" fill="#ffffff" opacity="0.12"/>
+<text x="735.0" y="62" text-anchor="middle" style="font:800 30px -apple-system,Segoe UI,Helvetica,Arial,sans-serif" fill="#58a6ff">Bronze</text>
+<text x="735.0" y="88" text-anchor="middle" style="font:500 13px -apple-system,Segoe UI,Helvetica,Arial,sans-serif" fill="#9fb3bf">Toronto Science Fair</text>
+</svg>

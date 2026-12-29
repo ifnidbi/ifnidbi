@@ -10,10 +10,16 @@
 
 </div>
 
-- 💼 **ex-swe intern @ Idrak** (startup), Apr to Jul 2026: Python, FastAPI and PostgreSQL backend for a Shopify fulfillment platform
-- 🎓 **3rd year Software Engineering @ Ontario Tech**, looking for summer 2027 internships
+<img src="assets/stats.svg" width="100%" alt="quick stats"/>
 
-### 🛠️ projects
+- 💼 **ex-swe intern @ Idrak**, Apr to Jul 2026. Backend for a Shopify fulfillment platform in Python, FastAPI and PostgreSQL
+- 🐛 **favourite fix:** one bad order used to undo the whole batch. Now it fails on its own and the rest go through
+- 🎓 **3rd year Software Engineering @ Ontario Tech**
+- 💸 **side project:** a Counter-Strike trade up tool that's made $1,000+. Website coming soon
+- 🏊 **lifeguard and swim instructor** for the City of Toronto. 1,000+ students taught
+- 🔎 **looking for summer 2027 internships**, anywhere in Canada
+
+<h3 align="center">🛠️ projects</h3>
 
 <table>
 <tr>
@@ -26,21 +32,27 @@
 </tr>
 </table>
 
-### 🌍 open source
+<h3 align="center">🌍 open source</h3>
 
 <!-- OSS:START -->
-<img src="oss-card.svg" width="420" alt="open source pull requests"/>
+<div align="center">
+<img src="oss-card.svg" width="100%" alt="open source pull requests"/>
 
-Merged fixes in:
+<table>
+<tr><th>merged into</th><th>fix</th><th>stars</th></tr>
+<tr><td><a href="https://github.com/ggml-org/llama.cpp/pull/35854"><b>ggml-org/llama.cpp</b></a></td><td>docs : fix preset examples after mmap removal</td><td align="right">⭐ 141.1k</td></tr>
+<tr><td><a href="https://github.com/psycopg/psycopg/pull/1588"><b>psycopg/psycopg</b></a></td><td>perf(c): dump big ints without a temporary bytes object</td><td align="right">⭐ 2.6k</td></tr>
+<tr><td><a href="https://github.com/psd-tools/psd-tools/pull/1353"><b>psd-tools/psd-tools</b></a></td><td>fix(composite): keep the Background under a shallow knockout at the document root</td><td align="right">⭐ 1.5k</td></tr>
+<tr><td><a href="https://github.com/narumiruna/pi-extensions/pull/2368"><b>narumiruna/pi-extensions</b></a></td><td>fix(pi-accounts): preserve provider model fields on runtime overlay</td><td align="right">⭐ 847</td></tr>
+<tr><td><a href="https://github.com/Sekai-World/sekai-viewer/pull/771"><b>Sekai-World/sekai-viewer</b></a></td><td>fix(live2d): keep parameter overrides after model updates</td><td align="right">⭐ 537</td></tr>
+</table>
 
-- [psycopg/psycopg](https://github.com/psycopg/psycopg/pull/1588): perf(c): dump big ints without a temporary bytes object
-- [psd-tools/psd-tools](https://github.com/psd-tools/psd-tools/pull/1353): fix(composite): keep the Background under a shallow knockout at the document root
-- [narumiruna/pi-extensions](https://github.com/narumiruna/pi-extensions/pull/2368): fix(pi-accounts): preserve provider model fields on runtime overlay
-- [Sekai-World/sekai-viewer](https://github.com/Sekai-World/sekai-viewer/pull/771): fix(live2d): keep parameter overrides after model updates
-
-<sub>[see everything in review](OSS.md) · updated daily by a GitHub Action</sub>
+<sub><a href="OSS.md">see what's in review</a> · updates every few hours</sub>
+</div>
 <!-- OSS:END -->
 
-### ⚡ what i use
+<h3 align="center">⚡ what i use</h3>
 
-<img src="https://skillicons.dev/icons?i=python,fastapi,postgres,docker,git,java,cpp,js,ts,vue,nuxtjs,nodejs,express,mongodb,mysql,flask,arduino&perline=17" alt="tech I use"/>
+<p align="center"><img src="https://skillicons.dev/icons?i=python,fastapi,postgres,docker,git,java,cpp,js,ts,vue,nuxtjs,nodejs,express,mongodb,mysql,flask,arduino&perline=9" alt="tech I use"/></p>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=90&section=footer" width="100%" alt=""/>

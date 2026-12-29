@@ -1,9 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="420" height="96" viewBox="0 0 420 96">
-<rect x="0.5" y="0.5" width="419" height="95" rx="12" fill="#0d1117" stroke="#30363d"/>
-<text x="28" y="52" style="font:700 32px -apple-system,Segoe UI,Helvetica,Arial,sans-serif" fill="#a371f7">4</text>
-<text x="28" y="76" style="font:13px -apple-system,Segoe UI,Helvetica,Arial,sans-serif" fill="#8b949e">merged</text>
-<text x="163" y="52" style="font:700 32px -apple-system,Segoe UI,Helvetica,Arial,sans-serif" fill="#e6edf3">11</text>
-<text x="163" y="76" style="font:13px -apple-system,Segoe UI,Helvetica,Arial,sans-serif" fill="#8b949e">in review</text>
-<text x="298" y="52" style="font:700 32px -apple-system,Segoe UI,Helvetica,Arial,sans-serif" fill="#e6edf3">15</text>
-<text x="298" y="76" style="font:13px -apple-system,Segoe UI,Helvetica,Arial,sans-serif" fill="#8b949e">projects</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="120" viewBox="0 0 840 120">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0f2027"/><stop offset="0.5" stop-color="#203a43"/><stop offset="1" stop-color="#2c5364"/></linearGradient></defs>
+<rect width="840" height="120" rx="14" fill="url(#g)"/>
+<text x="140.0" y="64" text-anchor="middle" style="font:800 36px -apple-system,Segoe UI,Helvetica,Arial,sans-serif" fill="#58a6ff">5</text>
+<text x="140.0" y="90" text-anchor="middle" style="font:500 13px -apple-system,Segoe UI,Helvetica,Arial,sans-serif" fill="#9fb3bf">merged</text>
+<rect x="279.5" y="28" width="1" height="64" fill="#ffffff" opacity="0.12"/>
+<text x="420.0" y="64" text-anchor="middle" style="font:800 36px -apple-system,Segoe UI,Helvetica,Arial,sans-serif" fill="#58a6ff">11</text>
+<text x="420.0" y="90" text-anchor="middle" style="font:500 13px -apple-system,Segoe UI,Helvetica,Arial,sans-serif" fill="#9fb3bf">in review</text>
+<rect x="559.5" y="28" width="1" height="64" fill="#ffffff" opacity="0.12"/>
+<text x="700.0" y="64" text-anchor="middle" style="font:800 36px -apple-system,Segoe UI,Helvetica,Arial,sans-serif" fill="#58a6ff">16</text>
+<text x="700.0" y="90" text-anchor="middle" style="font:500 13px -apple-system,Segoe UI,Helvetica,Arial,sans-serif" fill="#9fb3bf">projects</text>
 </svg>

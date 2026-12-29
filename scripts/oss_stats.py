@@ -4,6 +4,7 @@
 Writes OSS.md and the one-line summary between the OSS markers in README.md.
 Runs daily from .github/workflows/oss-stats.yml. Needs GITHUB_TOKEN.
 """
+import html
 import json
 import os
 import re
@@ -55,25 +56,34 @@ def card(prs):
     review = [p for p in prs if p["state"] == "open"]
     projects = {p["repo"] for p in merged + review}
     nums = [(len(merged), "merged"), (len(review), "in review"), (len(projects), "projects")]
-    w, h = 420, 96
+    w, h = 840, 120
     f = "-apple-system,Segoe UI,Helvetica,Arial,sans-serif"
     s = [f'<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}">',
-         f'<rect x="0.5" y="0.5" width="{w-1}" height="{h-1}" rx="12" fill="#0d1117" stroke="#30363d"/>']
+         '<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0f2027"/>'
+         '<stop offset="0.5" stop-color="#203a43"/><stop offset="1" stop-color="#2c5364"/></linearGradient></defs>',
+         f'<rect width="{w}" height="{h}" rx="14" fill="url(#g)"/>']
     for i, (n, label) in enumerate(nums):
-        x = 28 + i * 135
-        color = "#a371f7" if i == 0 else "#e6edf3"
-        s.append(f'<text x="{x}" y="52" style="font:700 32px {f}" fill="{color}">{n}</text>')
-        s.append(f'<text x="{x}" y="76" style="font:13px {f}" fill="#8b949e">{label}</text>')
+        cx = w / 6 * (2 * i + 1)
+        if i:
+            s.append(f'<rect x="{w / 3 * i - 0.5}" y="28" width="1" height="64" fill="#ffffff" opacity="0.12"/>')
+        s.append(f'<text x="{cx}" y="64" text-anchor="middle" style="font:800 36px {f}" fill="#58a6ff">{n}</text>')
+        s.append(f'<text x="{cx}" y="90" text-anchor="middle" style="font:500 13px {f}" fill="#9fb3bf">{label}</text>')
     s.append("</svg>")
     return "\n".join(s) + "\n"
 
 
 def summary(prs):
     merged = sorted((p for p in prs if p["state"] == "merged"), key=lambda p: -p["stars"])
-    lines = ['<img src="oss-card.svg" width="420" alt="open source pull requests"/>', "", "Merged fixes in:", ""]
-    lines += [f"- [{p['repo']}]({p['url']}): {p['title']}" for p in merged]
-    lines += ["", "<sub>[see everything in review](OSS.md) · updated daily by a GitHub Action</sub>"]
-    return "\n".join(lines)
+    rows = "\n".join(f'<tr><td><a href="{p["url"]}"><b>{p["repo"]}</b></a></td><td>{html.escape(p["title"])}</td><td align="right">⭐ {fmt_stars(p["stars"])}</td></tr>' for p in merged)
+    return "\n".join([
+        '<div align="center">',
+        '<img src="oss-card.svg" width="100%" alt="open source pull requests"/>',
+        "",
+        f"<table>\n<tr><th>merged into</th><th>fix</th><th>stars</th></tr>\n{rows}\n</table>",
+        "",
+        '<sub><a href="OSS.md">see what\'s in review</a> · updates every few hours</sub>',
+        "</div>",
+    ])
 
 
 def full_list(prs):
