@@ -52,37 +52,42 @@ def fmt_stars(n):
 
 
 def card(prs):
-    merged = [p for p in prs if p["state"] == "merged"]
+    sans = "-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif"
+    mono = "ui-monospace,SFMono-Regular,Menlo,Consolas,monospace"
+    bg, line, text, muted, accent = "#0d1117", "#262c36", "#e6edf3", "#8b949e", "#ffb454"
+    merged = sorted((p for p in prs if p["state"] == "merged"), key=lambda p: -p["stars"])
     review = [p for p in prs if p["state"] == "open"]
     projects = {p["repo"] for p in merged + review}
-    nums = [(len(merged), "merged"), (len(review), "in review"), (len(projects), "projects")]
-    w, h = 840, 120
-    f = "-apple-system,Segoe UI,Helvetica,Arial,sans-serif"
-    s = [f'<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}">',
-         '<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0f2027"/>'
-         '<stop offset="0.5" stop-color="#203a43"/><stop offset="1" stop-color="#2c5364"/></linearGradient></defs>',
-         f'<rect width="{w}" height="{h}" rx="14" fill="url(#g)"/>']
-    for i, (n, label) in enumerate(nums):
-        cx = w / 6 * (2 * i + 1)
-        if i:
-            s.append(f'<rect x="{w / 3 * i - 0.5}" y="28" width="1" height="64" fill="#ffffff" opacity="0.12"/>')
-        s.append(f'<text x="{cx}" y="64" text-anchor="middle" style="font:800 36px {f}" fill="#58a6ff">{n}</text>')
-        s.append(f'<text x="{cx}" y="90" text-anchor="middle" style="font:500 13px {f}" fill="#9fb3bf">{label}</text>')
-    s.append("</svg>")
-    return "\n".join(s) + "\n"
+    w, row, top = 880, 34, 172
+    h = top + row * len(merged) + 4
+
+    def t(x, y, s, size, color=text, weight=400, font=sans, anchor="start", spacing=0):
+        return (f'<text x="{x}" y="{y}" text-anchor="{anchor}" fill="{color}" '
+                f'style="font:{weight} {size}px {font};letter-spacing:{spacing}px">{html.escape(str(s))}</text>')
+
+    out = [f'<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}">',
+           f'<rect x="0.5" y="0.5" width="{w-1}" height="{h-1}" rx="10" fill="{bg}" stroke="{line}"/>',
+           t(36, 42, "OPEN SOURCE", 12, muted, 500, mono, spacing=1.5),
+           t(w - 36, 42, "fixes i've sent to other people's projects", 12, muted, 500, mono, "end")]
+    for i, (n, label) in enumerate([(len(merged), "merged"), (len(review), "in review"), (len(projects), "projects")]):
+        x = 36 + i * 150
+        out += [t(x, 96, n, 34, accent, 700), t(x, 118, label, 12, muted, 500, mono)]
+    for i, p in enumerate(merged):
+        y = top + i * row
+        title = p["title"] if len(p["title"]) <= 62 else p["title"][:60] + "…"
+        out += [f'<line x1="36" y1="{y - 22}" x2="{w - 36}" y2="{y - 22}" stroke="{line}"/>',
+                t(36, y, p["repo"], 13, text, 600, mono),
+                t(300, y, title, 13, muted),
+                t(w - 36, y, f"★ {fmt_stars(p['stars'])}", 13, accent, 600, mono, "end")]
+    out.append("</svg>")
+    return "\n".join(out) + "\n"
 
 
 def summary(prs):
-    merged = sorted((p for p in prs if p["state"] == "merged"), key=lambda p: -p["stars"])
-    rows = "\n".join(f'<tr><td><a href="{p["url"]}"><b>{p["repo"]}</b></a></td><td>{html.escape(p["title"])}</td><td align="right">⭐&nbsp;{fmt_stars(p["stars"])}</td></tr>' for p in merged)
     return "\n".join([
-        '<div align="center">',
         '<img src="oss-card.svg" width="100%" alt="open source pull requests"/>',
         "",
-        f"<table>\n<tr><th>merged into</th><th>fix</th><th>stars</th></tr>\n{rows}\n</table>",
-        "",
-        '<sub><a href="OSS.md">see what\'s in review</a> · updates every few hours</sub>',
-        "</div>",
+        '<p align="right"><sub><a href="OSS.md">full list, including what\'s still in review →</a></sub></p>',
     ])
 
 

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="448" viewBox="0 0 880 448">
+<rect x="0.5" y="0.5" width="879" height="447" rx="10" fill="#0d1117" stroke="#262c36"/>
+<text x="36" y="42" text-anchor="start" fill="#8b949e" style="font:500 12px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;letter-spacing:1.5px">PROJECTS</text>
+<line x1="36" y1="64" x2="844" y2="64" stroke="#262c36"/>
+<text x="36" y="100" text-anchor="start" fill="#ffb454" style="font:600 13px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;letter-spacing:0px">01</text>
+<text x="80" y="100" text-anchor="start" fill="#e6edf3" style="font:700 19px -apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif;letter-spacing:0px">cs trade up maximizer</text>
+<text x="80" y="124" text-anchor="start" fill="#8b949e" style="font:400 14px -apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif;letter-spacing:0px">finds counter-strike trade ups worth more than they cost</text>
+<text x="80" y="144" text-anchor="start" fill="#8b949e" style="font:500 11px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;letter-spacing:0px">python · fastapi · postgresql</text>
+<text x="844" y="106" text-anchor="end" fill="#ffb454" style="font:700 26px -apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif;letter-spacing:0px">$1,000+</text>
+<text x="844" y="128" text-anchor="end" fill="#8b949e" style="font:500 11px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;letter-spacing:0px">profit so far</text>
+<line x1="36" y1="156" x2="844" y2="156" stroke="#262c36"/>
+<text x="36" y="192" text-anchor="start" fill="#ffb454" style="font:600 13px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;letter-spacing:0px">02</text>
+<text x="80" y="192" text-anchor="start" fill="#e6edf3" style="font:700 19px -apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif;letter-spacing:0px">posture correction device</text>
+<text x="80" y="216" text-anchor="start" fill="#8b949e" style="font:400 14px -apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif;letter-spacing:0px">a wearable that catches you slouching. built with a partner</text>
+<text x="80" y="236" text-anchor="start" fill="#8b949e" style="font:500 11px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;letter-spacing:0px">arduino · c++</text>
+<text x="844" y="198" text-anchor="end" fill="#ffb454" style="font:700 26px -apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif;letter-spacing:0px">bronze</text>
+<text x="844" y="220" text-anchor="end" fill="#8b949e" style="font:500 11px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;letter-spacing:0px">toronto science fair</text>
+<line x1="36" y1="248" x2="844" y2="248" stroke="#262c36"/>
+<text x="36" y="284" text-anchor="start" fill="#ffb454" style="font:600 13px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;letter-spacing:0px">03</text>
+<text x="80" y="284" text-anchor="start" fill="#e6edf3" style="font:700 19px -apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif;letter-spacing:0px">pomodoro phone lockbox</text>
+<text x="80" y="308" text-anchor="start" fill="#8b949e" style="font:400 14px -apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif;letter-spacing:0px">locks your phone away until your study cycles are done</text>
+<text x="80" y="328" text-anchor="start" fill="#8b949e" style="font:500 11px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;letter-spacing:0px">arduino · c++ · 3d printed</text>
+<text x="844" y="290" text-anchor="end" fill="#ffb454" style="font:700 26px -apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif;letter-spacing:0px">100%</text>
+<text x="844" y="312" text-anchor="end" fill="#8b949e" style="font:500 11px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;letter-spacing:0px">stem showcase</text>
+<line x1="36" y1="340" x2="844" y2="340" stroke="#262c36"/>
+<text x="36" y="376" text-anchor="start" fill="#ffb454" style="font:600 13px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;letter-spacing:0px">04</text>
+<text x="80" y="376" text-anchor="start" fill="#e6edf3" style="font:700 19px -apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif;letter-spacing:0px">extra-credit</text>
+<text x="80" y="400" text-anchor="start" fill="#8b949e" style="font:400 14px -apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif;letter-spacing:0px">marketplace for ontario tech students. i built almost all of it</text>
+<text x="80" y="420" text-anchor="start" fill="#8b949e" style="font:500 11px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;letter-spacing:0px">python · flask · mysql · docker</text>
+<text x="844" y="382" text-anchor="end" fill="#ffb454" style="font:700 26px -apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif;letter-spacing:0px">97%</text>
+<text x="844" y="404" text-anchor="end" fill="#8b949e" style="font:500 11px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;letter-spacing:0px">final grade</text>
+</svg>
