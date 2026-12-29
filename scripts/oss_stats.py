@@ -74,7 +74,7 @@ def card(prs):
 
 def summary(prs):
     merged = sorted((p for p in prs if p["state"] == "merged"), key=lambda p: -p["stars"])
-    rows = "\n".join(f'<tr><td><a href="{p["url"]}"><b>{p["repo"]}</b></a></td><td>{html.escape(p["title"])}</td><td align="right">⭐ {fmt_stars(p["stars"])}</td></tr>' for p in merged)
+    rows = "\n".join(f'<tr><td><a href="{p["url"]}"><b>{p["repo"]}</b></a></td><td>{html.escape(p["title"])}</td><td align="right">⭐&nbsp;{fmt_stars(p["stars"])}</td></tr>' for p in merged)
     return "\n".join([
         '<div align="center">',
         '<img src="oss-card.svg" width="100%" alt="open source pull requests"/>',
