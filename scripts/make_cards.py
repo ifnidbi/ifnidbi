@@ -1,12 +1,15 @@
 #!/usr/bin/env python3
-"""Draws the stats strip, project grid and link buttons in assets/. Run by hand after editing the text below."""
+"""Draws the section titles, stats strip, project grid and link buttons in assets/.
+Run by hand after editing the text below."""
 import html, os
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SANS = "-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif"
 MONO = "ui-monospace,SFMono-Regular,Menlo,Consolas,monospace"
-BG, TILE, LINE, TEXT, MUTED, ACCENT = "#0d1117", "#161b22", "#2a313c", "#e6edf3", "#8b949e", "#ffb454"
+BG, TILE, LINE, TEXT, MUTED = "#0d1117", "#161b22", "#2a313c", "#e6edf3", "#8b949e"
+GREEN, DEEP, MID = "#34d399", "#064e3b", "#0f3d2e"
 W = 880
+CHAR_W = 7.6  # rough average glyph width of 14px semibold sans, used to size the buttons
 
 
 def t(x, y, s, size, color=TEXT, weight=400, font=SANS, anchor="start", spacing=0):
@@ -14,24 +17,36 @@ def t(x, y, s, size, color=TEXT, weight=400, font=SANS, anchor="start", spacing=
             f'style="font:{weight} {size}px {font};letter-spacing:{spacing}px">{html.escape(s)}</text>')
 
 
-def svg(w, h, body):
+def svg(w, h, body, defs=""):
     return "\n".join([f'<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}">',
-                      *body, "</svg>"]) + "\n"
+                      defs, *body, "</svg>"]) + "\n"
+
+
+def section(num, title, note):
+    h = 48
+    b = [f'<rect x="0" y="8" width="44" height="26" rx="13" fill="{DEEP}"/>',
+         t(22, 26, num, 12, GREEN, 700, MONO, "middle"),
+         t(58, 28, title, 20, TEXT, 800),
+         f'<line x1="{58 + len(title) * 11.5 + 16}" y1="21" x2="{W}" y2="21" stroke="{LINE}"/>',
+         t(W, 44, note, 11, MUTED, 500, MONO, "end")]
+    return svg(W, h, b)
 
 
 def stats():
-    h = 112
+    h = 116
     items = [("Apr-Jul '26", "swe intern @ idrak"), ("$1,000+", "from my side project"),
              ("1,000+", "swimmers taught"), ("Bronze", "toronto science fair")]
-    b = [f'<rect x="0.5" y="0.5" width="{W-1}" height="{h-1}" rx="12" fill="{BG}" stroke="{LINE}"/>',
-         f'<rect x="0" y="0" width="{W}" height="4" rx="2" fill="{ACCENT}"/>']
+    defs = (f'<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1">'
+            f'<stop offset="0" stop-color="{DEEP}"/><stop offset="1" stop-color="#0b2a22"/></linearGradient></defs>')
+    b = [f'<rect width="{W}" height="{h}" rx="14" fill="url(#g)"/>']
     col = W / 4
     for i, (big, small) in enumerate(items):
         cx = col * i + col / 2
         if i:
-            b.append(f'<line x1="{col*i}" y1="30" x2="{col*i}" y2="86" stroke="{LINE}"/>')
-        b += [t(cx, 62, big, 28, ACCENT, 800, anchor="middle"), t(cx, 86, small, 12, MUTED, 500, MONO, "middle")]
-    return svg(W, h, b)
+            b.append(f'<line x1="{col*i}" y1="30" x2="{col*i}" y2="86" stroke="#ffffff" stroke-opacity="0.12"/>')
+        b += [t(cx, 64, big, 30, "#ffffff", 800, anchor="middle"),
+              t(cx, 88, small, 12, GREEN, 600, MONO, "middle")]
+    return svg(W, h, b, defs)
 
 
 PROJECTS = [
@@ -43,21 +58,24 @@ PROJECTS = [
 
 
 def projects():
-    gap, th = 16, 176
+    gap, th, band = 18, 190, 64
     tw = (W - gap) / 2
     h = th * 2 + gap
     b = []
     for i, (name, l1, l2, tags, big, small) in enumerate(PROJECTS):
         x, y = (i % 2) * (tw + gap), (i // 2) * (th + gap)
-        b += [f'<rect x="{x+0.5}" y="{y+0.5}" width="{tw-1}" height="{th-1}" rx="12" fill="{TILE}" stroke="{LINE}"/>',
-              t(x + 24, y + 36, f"0{i+1}", 12, ACCENT, 600, MONO, spacing=1),
-              t(x + tw - 24, y + 40, big, 26, ACCENT, 800, anchor="end"),
-              t(x + tw - 24, y + 58, small, 11, MUTED, 500, MONO, "end"),
-              t(x + 24, y + 86, name, 19, TEXT, 700),
-              t(x + 24, y + 110, l1, 14, MUTED),
-              t(x + 24, y + 129, l2, 14, MUTED),
-              f'<line x1="{x+24}" y1="{y+146}" x2="{x+tw-24}" y2="{y+146}" stroke="{LINE}"/>',
-              t(x + 24, y + 164, tags, 11, MUTED, 500, MONO)]
+        b += [f'<clipPath id="c{i}"><rect x="{x}" y="{y}" width="{tw}" height="{th}" rx="14"/></clipPath>',
+              f'<g clip-path="url(#c{i})">',
+              f'<rect x="{x}" y="{y}" width="{tw}" height="{th}" fill="{TILE}"/>',
+              f'<rect x="{x}" y="{y}" width="{tw}" height="{band}" fill="{MID}"/>',
+              "</g>",
+              f'<rect x="{x+0.5}" y="{y+0.5}" width="{tw-1}" height="{th-1}" rx="14" fill="none" stroke="{LINE}"/>',
+              t(x + 22, y + 42, big, 26, "#ffffff", 800),
+              t(x + tw - 22, y + 39, small, 11, GREEN, 600, MONO, "end"),
+              t(x + 22, y + band + 34, name, 18, TEXT, 700),
+              t(x + 22, y + band + 58, l1, 14, MUTED),
+              t(x + 22, y + band + 77, l2, 14, MUTED),
+              t(x + 22, y + th - 16, tags, 11, GREEN, 500, MONO)]
     return svg(W, h, b)
 
 
@@ -69,15 +87,17 @@ ICONS = {
 
 
 def button(icon, label):
-    w = 48 + len(label) * 8.4 + 18
+    w = round(44 + len(label) * CHAR_W + 18)
     b = [f'<rect x="0.5" y="0.5" width="{w-1}" height="37" rx="19" fill="{TILE}" stroke="{LINE}"/>',
-         ICONS[icon].format(a=ACCENT, f=SANS),
+         ICONS[icon].format(a=GREEN, f=SANS),
          t(44, 24, label, 14, TEXT, 600)]
-    return svg(int(w), 38, b)
+    return svg(w, 38, b)
 
 
 if __name__ == "__main__":
     out = {"stats": stats(), "projects": projects(),
+           "sec-projects": section("01", "projects", "hardware, school and side projects"),
+           "sec-oss": section("02", "open source", "updates on its own every 3 hours"),
            "btn-linkedin": button("linkedin", "LinkedIn"),
            "btn-email": button("email", "Email me"),
            "btn-location": button("location", "Toronto, open to all of Canada")}

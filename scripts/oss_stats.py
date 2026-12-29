@@ -54,32 +54,36 @@ def fmt_stars(n):
 def card(prs):
     sans = "-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif"
     mono = "ui-monospace,SFMono-Regular,Menlo,Consolas,monospace"
-    bg, line, text, muted, accent = "#0d1117", "#2a313c", "#e6edf3", "#8b949e", "#ffb454"
+    tile, line, text, muted, green, mid = "#161b22", "#2a313c", "#e6edf3", "#8b949e", "#34d399", "#0f3d2e"
     merged = sorted((p for p in prs if p["state"] == "merged"), key=lambda p: -p["stars"])
     review = [p for p in prs if p["state"] == "open"]
     projects = {p["repo"] for p in merged + review}
-    w, row, top = 880, 34, 172
-    h = top + row * len(merged) + 4
+    w, side, row, top = 880, 200, 38, 84
+    h = max(236, top + row * len(merged) + 18)
 
     def t(x, y, s, size, color=text, weight=400, font=sans, anchor="start", spacing=0):
         return (f'<text x="{x}" y="{y}" text-anchor="{anchor}" fill="{color}" '
                 f'style="font:{weight} {size}px {font};letter-spacing:{spacing}px">{html.escape(str(s))}</text>')
 
     out = [f'<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}">',
-           f'<rect x="0.5" y="0.5" width="{w-1}" height="{h-1}" rx="12" fill="{bg}" stroke="{line}"/>',
-           f'<rect x="0" y="0" width="{w}" height="4" rx="2" fill="{accent}"/>',
-           t(36, 42, "OPEN SOURCE", 12, muted, 500, mono, spacing=1.5),
-           t(w - 36, 42, "fixes i've sent to other people's projects", 12, muted, 500, mono, "end")]
-    for i, (n, label) in enumerate([(len(merged), "merged"), (len(review), "in review"), (len(projects), "projects")]):
-        x = 36 + i * 150
-        out += [t(x, 96, n, 34, accent, 700), t(x, 118, label, 12, muted, 500, mono)]
+           f'<clipPath id="c"><rect width="{w}" height="{h}" rx="14"/></clipPath>',
+           f'<g clip-path="url(#c)"><rect width="{w}" height="{h}" fill="{tile}"/>'
+           f'<rect width="{side}" height="{h}" fill="{mid}"/></g>',
+           f'<rect x="0.5" y="0.5" width="{w-1}" height="{h-1}" rx="14" fill="none" stroke="{line}"/>']
+    nums = [(len(merged), "merged"), (len(review), "in review"), (len(projects), "projects")]
+    gap = (h - 40) / 3
+    for i, (n, label) in enumerate(nums):
+        y = 20 + gap * i + gap / 2
+        out += [t(32, y + 6, n, 32, "#ffffff", 800), t(side - 28, y + 2, label, 12, green, 600, mono, "end")]
+    x0 = side + 30
+    out += [t(x0, 44, "TOP MERGED FIXES, BY STARS", 11, muted, 600, mono, spacing=1.5)]
     for i, p in enumerate(merged):
         y = top + i * row
-        title = p["title"] if len(p["title"]) <= 62 else p["title"][:60] + "…"
-        out += [f'<line x1="36" y1="{y - 22}" x2="{w - 36}" y2="{y - 22}" stroke="{line}"/>',
-                t(36, y, p["repo"], 13, text, 600, mono),
-                t(300, y, title, 13, muted),
-                t(w - 36, y, f"★ {fmt_stars(p['stars'])}", 13, accent, 600, mono, "end")]
+        title = p["title"] if len(p["title"]) <= 46 else p["title"][:44] + "…"
+        out += [f'<line x1="{x0}" y1="{y - 24}" x2="{w - 28}" y2="{y - 24}" stroke="{line}"/>',
+                t(x0, y, p["repo"], 13, text, 700, mono),
+                t(x0 + 220, y, title, 13, muted),
+                t(w - 28, y, f"★ {fmt_stars(p['stars'])}", 13, green, 700, mono, "end")]
     out.append("</svg>")
     return "\n".join(out) + "\n"
 

@@ -1,28 +1,28 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="880" height="312" viewBox="0 0 880 312">
-<rect x="0.5" y="0.5" width="879" height="311" rx="12" fill="#0d1117" stroke="#2a313c"/>
-<rect x="0" y="0" width="880" height="4" rx="2" fill="#ffb454"/>
-<text x="36" y="42" text-anchor="start" fill="#8b949e" style="font:500 12px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;letter-spacing:1.5px">OPEN SOURCE</text>
-<text x="844" y="42" text-anchor="end" fill="#8b949e" style="font:500 12px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;letter-spacing:0px">fixes i&#x27;ve sent to other people&#x27;s projects</text>
-<text x="36" y="96" text-anchor="start" fill="#ffb454" style="font:700 34px -apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif;letter-spacing:0px">4</text>
-<text x="36" y="118" text-anchor="start" fill="#8b949e" style="font:500 12px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;letter-spacing:0px">merged</text>
-<text x="186" y="96" text-anchor="start" fill="#ffb454" style="font:700 34px -apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif;letter-spacing:0px">11</text>
-<text x="186" y="118" text-anchor="start" fill="#8b949e" style="font:500 12px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;letter-spacing:0px">in review</text>
-<text x="336" y="96" text-anchor="start" fill="#ffb454" style="font:700 34px -apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif;letter-spacing:0px">15</text>
-<text x="336" y="118" text-anchor="start" fill="#8b949e" style="font:500 12px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;letter-spacing:0px">projects</text>
-<line x1="36" y1="150" x2="844" y2="150" stroke="#2a313c"/>
-<text x="36" y="172" text-anchor="start" fill="#e6edf3" style="font:600 13px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;letter-spacing:0px">ggml-org/llama.cpp</text>
-<text x="300" y="172" text-anchor="start" fill="#8b949e" style="font:400 13px -apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif;letter-spacing:0px">docs : fix preset examples after mmap removal</text>
-<text x="844" y="172" text-anchor="end" fill="#ffb454" style="font:600 13px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;letter-spacing:0px">★ 141.1k</text>
-<line x1="36" y1="184" x2="844" y2="184" stroke="#2a313c"/>
-<text x="36" y="206" text-anchor="start" fill="#e6edf3" style="font:600 13px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;letter-spacing:0px">psycopg/psycopg</text>
-<text x="300" y="206" text-anchor="start" fill="#8b949e" style="font:400 13px -apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif;letter-spacing:0px">perf(c): dump big ints without a temporary bytes object</text>
-<text x="844" y="206" text-anchor="end" fill="#ffb454" style="font:600 13px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;letter-spacing:0px">★ 2.6k</text>
-<line x1="36" y1="218" x2="844" y2="218" stroke="#2a313c"/>
-<text x="36" y="240" text-anchor="start" fill="#e6edf3" style="font:600 13px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;letter-spacing:0px">psd-tools/psd-tools</text>
-<text x="300" y="240" text-anchor="start" fill="#8b949e" style="font:400 13px -apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif;letter-spacing:0px">fix(composite): keep the Background under a shallow knockout…</text>
-<text x="844" y="240" text-anchor="end" fill="#ffb454" style="font:600 13px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;letter-spacing:0px">★ 1.5k</text>
-<line x1="36" y1="252" x2="844" y2="252" stroke="#2a313c"/>
-<text x="36" y="274" text-anchor="start" fill="#e6edf3" style="font:600 13px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;letter-spacing:0px">narumiruna/pi-extensions</text>
-<text x="300" y="274" text-anchor="start" fill="#8b949e" style="font:400 13px -apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif;letter-spacing:0px">fix(pi-accounts): preserve provider model fields on runtime …</text>
-<text x="844" y="274" text-anchor="end" fill="#ffb454" style="font:600 13px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;letter-spacing:0px">★ 847</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="254" viewBox="0 0 880 254">
+<clipPath id="c"><rect width="880" height="254" rx="14"/></clipPath>
+<g clip-path="url(#c)"><rect width="880" height="254" fill="#161b22"/><rect width="200" height="254" fill="#0f3d2e"/></g>
+<rect x="0.5" y="0.5" width="879" height="253" rx="14" fill="none" stroke="#2a313c"/>
+<text x="32" y="61.666666666666664" text-anchor="start" fill="#ffffff" style="font:800 32px -apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif;letter-spacing:0px">4</text>
+<text x="172" y="57.666666666666664" text-anchor="end" fill="#34d399" style="font:600 12px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;letter-spacing:0px">merged</text>
+<text x="32" y="133.0" text-anchor="start" fill="#ffffff" style="font:800 32px -apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif;letter-spacing:0px">11</text>
+<text x="172" y="129.0" text-anchor="end" fill="#34d399" style="font:600 12px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;letter-spacing:0px">in review</text>
+<text x="32" y="204.33333333333331" text-anchor="start" fill="#ffffff" style="font:800 32px -apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif;letter-spacing:0px">15</text>
+<text x="172" y="200.33333333333331" text-anchor="end" fill="#34d399" style="font:600 12px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;letter-spacing:0px">projects</text>
+<text x="230" y="44" text-anchor="start" fill="#8b949e" style="font:600 11px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;letter-spacing:1.5px">TOP MERGED FIXES, BY STARS</text>
+<line x1="230" y1="60" x2="852" y2="60" stroke="#2a313c"/>
+<text x="230" y="84" text-anchor="start" fill="#e6edf3" style="font:700 13px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;letter-spacing:0px">ggml-org/llama.cpp</text>
+<text x="450" y="84" text-anchor="start" fill="#8b949e" style="font:400 13px -apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif;letter-spacing:0px">docs : fix preset examples after mmap removal</text>
+<text x="852" y="84" text-anchor="end" fill="#34d399" style="font:700 13px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;letter-spacing:0px">★ 141.1k</text>
+<line x1="230" y1="98" x2="852" y2="98" stroke="#2a313c"/>
+<text x="230" y="122" text-anchor="start" fill="#e6edf3" style="font:700 13px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;letter-spacing:0px">psycopg/psycopg</text>
+<text x="450" y="122" text-anchor="start" fill="#8b949e" style="font:400 13px -apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif;letter-spacing:0px">perf(c): dump big ints without a temporary b…</text>
+<text x="852" y="122" text-anchor="end" fill="#34d399" style="font:700 13px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;letter-spacing:0px">★ 2.6k</text>
+<line x1="230" y1="136" x2="852" y2="136" stroke="#2a313c"/>
+<text x="230" y="160" text-anchor="start" fill="#e6edf3" style="font:700 13px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;letter-spacing:0px">psd-tools/psd-tools</text>
+<text x="450" y="160" text-anchor="start" fill="#8b949e" style="font:400 13px -apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif;letter-spacing:0px">fix(composite): keep the Background under a …</text>
+<text x="852" y="160" text-anchor="end" fill="#34d399" style="font:700 13px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;letter-spacing:0px">★ 1.5k</text>
+<line x1="230" y1="174" x2="852" y2="174" stroke="#2a313c"/>
+<text x="230" y="198" text-anchor="start" fill="#e6edf3" style="font:700 13px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;letter-spacing:0px">narumiruna/pi-extensions</text>
+<text x="450" y="198" text-anchor="start" fill="#8b949e" style="font:400 13px -apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif;letter-spacing:0px">fix(pi-accounts): preserve provider model fi…</text>
+<text x="852" y="198" text-anchor="end" fill="#34d399" style="font:700 13px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;letter-spacing:0px">★ 847</text>
 </svg>
