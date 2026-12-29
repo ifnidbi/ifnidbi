@@ -9,7 +9,7 @@ MONO = "ui-monospace,SFMono-Regular,Menlo,Consolas,monospace"
 BG, TILE, LINE, TEXT, MUTED = "#0d1117", "#161b22", "#2a313c", "#e6edf3", "#8b949e"
 GREEN, DEEP, MID = "#34d399", "#064e3b", "#0f3d2e"
 W = 880
-CHAR_W = 7.6  # rough average glyph width of 14px semibold sans, used to size the buttons
+CHAR_W = 6.4  # rough average glyph width of 14px semibold sans, used to size the buttons
 
 
 def t(x, y, s, size, color=TEXT, weight=400, font=SANS, anchor="start", spacing=0):
@@ -87,7 +87,7 @@ ICONS = {
 
 
 def button(icon, label):
-    w = round(44 + len(label) * CHAR_W + 18)
+    w = round(44 + len(label) * CHAR_W + 20)
     b = [f'<rect x="0.5" y="0.5" width="{w-1}" height="37" rx="19" fill="{TILE}" stroke="{LINE}"/>',
          ICONS[icon].format(a=GREEN, f=SANS),
          t(44, 24, label, 14, TEXT, 600)]

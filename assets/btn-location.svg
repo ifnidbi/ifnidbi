@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="290" height="38" viewBox="0 0 290 38">
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="38" viewBox="0 0 256 38">
 
-<rect x="0.5" y="0.5" width="289" height="37" rx="19" fill="#161b22" stroke="#2a313c"/>
+<rect x="0.5" y="0.5" width="255" height="37" rx="19" fill="#161b22" stroke="#2a313c"/>
 <path d="M25 9 C20 9 17 12.5 17 16.5 C17 22 25 29 25 29 C25 29 33 22 33 16.5 C33 12.5 30 9 25 9 Z" fill="#34d399"/><circle cx="25" cy="16.5" r="3" fill="#0d1117"/>
 <text x="44" y="24" text-anchor="start" fill="#e6edf3" style="font:600 14px -apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif;letter-spacing:0px">Toronto, open to all of Canada</text>
 </svg>
