@@ -43,7 +43,7 @@
 <tr><td><a href="https://github.com/ggml-org/llama.cpp/pull/35854"><b>ggml-org/llama.cpp</b></a></td><td>docs : fix preset examples after mmap removal</td><td align="right">⭐&nbsp;141.4k</td></tr>
 <tr><td><a href="https://github.com/psycopg/psycopg/pull/1588"><b>psycopg/psycopg</b></a></td><td>perf(c): dump big ints without a temporary bytes object</td><td align="right">⭐&nbsp;2.6k</td></tr>
 <tr><td><a href="https://github.com/psd-tools/psd-tools/pull/1353"><b>psd-tools/psd-tools</b></a></td><td>fix(composite): keep the Background under a shallow knockout at the document root</td><td align="right">⭐&nbsp;1.5k</td></tr>
-<tr><td><a href="https://github.com/narumiruna/pi-extensions/pull/2368"><b>narumiruna/pi-extensions</b></a></td><td>fix(pi-accounts): preserve provider model fields on runtime overlay</td><td align="right">⭐&nbsp;849</td></tr>
+<tr><td><a href="https://github.com/narumiruna/pi-extensions/pull/2368"><b>narumiruna/pi-extensions</b></a></td><td>fix(pi-accounts): preserve provider model fields on runtime overlay</td><td align="right">⭐&nbsp;850</td></tr>
 <tr><td><a href="https://github.com/Sekai-World/sekai-viewer/pull/771"><b>Sekai-World/sekai-viewer</b></a></td><td>fix(live2d): keep parameter overrides after model updates</td><td align="right">⭐&nbsp;537</td></tr>
 </table>
 
