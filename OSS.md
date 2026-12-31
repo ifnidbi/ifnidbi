@@ -2,7 +2,7 @@
 
 ## Merged
 
-- [ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp/pull/35854) (141.3k stars): docs : fix preset examples after mmap removal
+- [ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp/pull/35854) (141.4k stars): docs : fix preset examples after mmap removal
 - [psycopg/psycopg](https://github.com/psycopg/psycopg/pull/1588) (2.6k stars): perf(c): dump big ints without a temporary bytes object
 - [psd-tools/psd-tools](https://github.com/psd-tools/psd-tools/pull/1353) (1.5k stars): fix(composite): keep the Background under a shallow knockout at the document root
 - [narumiruna/pi-extensions](https://github.com/narumiruna/pi-extensions/pull/2368) (849 stars): fix(pi-accounts): preserve provider model fields on runtime overlay
