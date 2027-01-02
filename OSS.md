@@ -15,7 +15,7 @@
 - [huggingface/diffusers](https://github.com/huggingface/diffusers/pull/15723) (35.2k stars): [community] Fix batched denoising in ComposableStableDiffusionPipeline
 - [Lightning-AI/pytorch-lightning](https://github.com/Lightning-AI/pytorch-lightning/pull/22456) (31.6k stars): Fix TorchScript loading of models with an AttributeDict attribute
 - [helm/helm](https://github.com/helm/helm/pull/33191) (30.8k stars): fix(getter): parse OCI plugin names with registry.GetPluginName
-- [vercel/ai](https://github.com/vercel/ai/pull/26687) (28.8k stars): feat(ai): pass providerOptions to maxImagesPerCall function
+- [vercel/ai](https://github.com/vercel/ai/pull/26687) (28.9k stars): feat(ai): pass providerOptions to maxImagesPerCall function
 - [modelcontextprotocol/typescript-sdk](https://github.com/modelcontextprotocol/typescript-sdk/pull/3421) (14k stars): docs(clients): document StreamableHTTPClientTransport requestInit for custom headers
 - [dask/dask](https://github.com/dask/dask/pull/12920) (14k stars): Use cross-process lock for SerializableLock in da.store
 - [kanbn/kan](https://github.com/kanbn/kan/pull/890) (6.2k stars): fix(web): allow thumbnails from S3 on private IPs
